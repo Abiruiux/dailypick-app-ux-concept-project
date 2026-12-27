@@ -1936,6 +1936,14 @@
       height: 112px;
       border-radius: 12px;
     }
+
+    /* Borderless Clean Screen Cards (Matches Prototype Showcase Stage - Zero Black Bezel) */
+    .dp-phone,
+    .dp-phone-splash {
+      border: none !important;
+      border-radius: 28px !important;
+      box-shadow: 0 22px 52px rgba(15, 23, 42, 0.11), 0 4px 14px rgba(15, 23, 42, 0.05) !important;
+    }
   </style>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
@@ -2516,72 +2524,115 @@
         <div class="dp-phone">
           <div class="dp-statusbar"><span>9:30</span><span class="dp-status-icons" aria-hidden="true"><svg width="14" height="12" viewBox="0 0 16 12" fill="currentColor"><path d="M8 12L0.5 3.6C2.6 1.8 5.2 0.8 8 0.8s5.4 1 7.5 2.8L8 12z" opacity="0.22"/></svg><svg width="12" height="12" viewBox="0 0 14 14" fill="currentColor"><polygon points="1,13 13,1 13,13"/></svg><svg width="9" height="13" viewBox="0 0 10 14" fill="currentColor"><rect x="3" y="0" width="4" height="1.5" rx="0.5" opacity="0.28"/><rect x="1" y="1.8" width="8" height="12" rx="1.2" opacity="0.28"/><rect x="1" y="6.8" width="8" height="7" rx="1"/></svg></span></div>
           
-    <div class="dp-header-seamless">
-      <div class="dp-topbar">
-        <div class="min-w-0 flex flex-col gap-0.5">
-          <div class="text-lg leading-6 font-medium truncate" style="color:var(--color-text-primary);">Good morning, Alex</div>
-          <span class="dp-location-btn"><svg width="16" height="16" viewBox="0 0 48 48" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="40" rx="17" ry="5.5"/><path d="M24 39 12.5 23A12.5 12.5 0 1 1 35.5 23L24 39Z" fill="#FAFAFA"/><circle cx="24" cy="19" r="4.8"/></svg><span class="truncate">Dhaka, Bangladesh</span></span>
-        </div>
-        <div class="flex items-center gap-2 shrink-0">
-          <span class="dp-icon-btn"><span class="dp-notif-dot" aria-hidden="true"></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span>
-          <span class="dp-icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>
-        </div>
-      </div>
-      <div class="dp-search-row">
-        <div class="dp-search-wrap">
-          <svg class="dp-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
-          <input class="dp-search-input" type="text" readonly value="" placeholder="Search grocery, kitchen, tech..." />
-        </div>
-        <span class="dp-filter-trigger has-active"><span class="dp-filter-badge">2</span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><circle cx="9" cy="6" r="2" fill="#FFFFFF"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2" fill="#FFFFFF"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="10" cy="18" r="2" fill="#FFFFFF"/></svg></span>
-      </div>
-      <div class="dp-cat-row">
-        <span class="dp-cat-item active"><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:all" alt="All" /></span><span class="dp-cat-label">All</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:trending" alt="Trending" /></span><span class="dp-cat-label">Trending</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:grocery" alt="Grocery" /></span><span class="dp-cat-label">Grocery</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:kitchen" alt="Kitchen" /></span><span class="dp-cat-label">Kitchen</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:home" alt="Home" /></span><span class="dp-cat-label">Home</span></span>
-      </div>
-    </div>
-          <div class="dp-body" style="overflow:hidden;">
-            <div class="dp-disclosure"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0" style="margin-top:2px;" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span>Affiliate disclosure: We may earn a commission when you buy through partner stores, at no extra cost to you.</span></div>
-            <div class="dp-grid">
-              
-    <div class="dp-card">
-      <div class="dp-thumb-well">
-        <span class="dp-discount-pill">-24%</span>
-        <img class="dp-thumb-img" data-dp-asset="prod:oats" alt="Organic Rolled Oats" />
-      </div>
-      <div class="flex items-center justify-between gap-1 text-xs" style="color:var(--color-text-secondary);">
-        <span class="dp-store-badge"><img class="dp-store-logo is-walmart" data-dp-asset="logo:Walmart" alt="Walmart" /></span>
-        <span class="inline-flex items-center gap-0.5 font-semibold shrink-0" style="color:var(--color-text-primary);"><svg width="12" height="12" viewBox="0 0 24 24" fill="#FF591F" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>4.7</span>
-      </div>
-      <div class="dp-product-title">Organic Rolled Oats</div>
-      <div class="dp-product-unit">500g pouch</div>
-      <div class="dp-price-row"><span class="dp-price-now">৳ 779</span><span class="dp-price-was">৳ 1020</span></div>
-      <div class="dp-freshness">Checked 8m ago</div>
-      <div class="dp-card-actions">
-        <span class="dp-buy-btn">Buy Now</span>
-        <span class="dp-save-btn saved"><svg width="16" height="16" viewBox="0 0 24 24" fill="#FF591F" stroke="#FF591F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
-      </div>
-    </div>
-              
-    <div class="dp-card">
-      <div class="dp-thumb-well">
-        <span class="dp-discount-pill">-19%</span>
-        <img class="dp-thumb-img" data-dp-asset="prod:blender" alt="Portable USB Mini Blender" />
-      </div>
-      <div class="flex items-center justify-between gap-1 text-xs" style="color:var(--color-text-secondary);">
-        <span class="dp-store-badge"><img class="dp-store-logo is-amazon" data-dp-asset="logo:Amazon" alt="Amazon" /></span>
-        <span class="inline-flex items-center gap-0.5 font-semibold shrink-0" style="color:var(--color-text-primary);"><svg width="12" height="12" viewBox="0 0 24 24" fill="#FF591F" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>4.6</span>
-      </div>
-      <div class="dp-product-title">Portable USB Mini Blender</div>
-      <div class="dp-product-unit">380ml</div>
-      <div class="dp-price-row"><span class="dp-price-now">৳ 2999</span><span class="dp-price-was">৳ 3720</span></div>
-      <div class="dp-freshness">Checked 14m ago</div>
-      <div class="dp-card-actions">
-        <span class="dp-buy-btn">Buy Now</span>
-        <span class="dp-save-btn saved"><svg width="16" height="16" viewBox="0 0 24 24" fill="#FF591F" stroke="#FF591F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
-      </div>
-    </div>
+          <div class="dp-header-seamless">
+            <div class="dp-topbar">
+              <div class="min-w-0 flex flex-col gap-0.5">
+                <div class="text-lg leading-6 font-medium truncate" style="color:var(--color-text-primary);">Good afternoon, Alex</div>
+                <span class="dp-location-btn"><svg data-icon="location-pin" width="20" height="20" viewBox="0 0 48 48" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="40" rx="17" ry="5.5"/><path d="M24 39 12.5 23A12.5 12.5 0 1 1 35.5 23L24 39Z" fill="#FAFAFA"/><circle cx="24" cy="19" r="4.8"/></svg><span class="truncate">Dhaka, Bangladesh</span></span>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <span class="dp-icon-btn"><svg data-icon="bell" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 24c-1.93 0-3.5-1.57-3.5-3.5a.5.5 0 0 1 1 0c0 1.378 1.122 2.5 2.5 2.5s2.5-1.122 2.5-2.5a.5.5 0 0 1 1 0c0 1.93-1.57 3.5-3.5 3.5" fill="#171717" stroke="#171717" stroke-width="0.8" stroke-linejoin="round"/><path d="M18.5 21h-17a1.502 1.502 0 0 1-.975-2.64 1 1 0 0 1 .064-.046A6.98 6.98 0 0 0 3 13.04V10c0-3.292 2.337-6.173 5.558-6.849a.5.5 0 1 1 .205.979A6.02 6.02 0 0 0 4 10v3.04a7.97 7.97 0 0 1-2.816 6.081l-.046.035A.5.5 0 0 0 1.5 20h17a.5.5 0 0 0 .362-.845l-.044-.033a7.94 7.94 0 0 1-2.166-2.922.5.5 0 1 1 .916-.402 7 7 0 0 0 1.845 2.516.4.4 0 0 1 .062.045A1.502 1.502 0 0 1 18.5 21" fill="#171717" stroke="#171717" stroke-width="0.8" stroke-linejoin="round"/><circle cx="17.5" cy="6.5" r="6.5" fill="#FF591F"/><path d="M19 9.5h-3a.5.5 0 0 1-.5-.5v-.75A2.25 2.25 0 0 1 17.75 6a.75.75 0 0 0 0-1.5H16a.5.5 0 0 1 0-1h1.75c.965 0 1.75.785 1.75 1.75S18.715 7 17.75 7c-.689 0-1.25.561-1.25 1.25v.25H19a.5.5 0 0 1 0 1" fill="#FFFFFF"/></svg></span>
+                <span class="dp-icon-btn"><svg data-icon="settings" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                  </svg></span>
+              </div>
+            </div>
+            <div class="dp-search-row">
+              <div class="dp-search-wrap">
+                <svg data-icon="search" class="dp-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7.5"/>
+                <line x1="20" y1="20" x2="16.35" y2="16.35"/>
+              </svg>
+                <input class="dp-search-input" type="text" readonly value="" placeholder="Search grocery, kitchen,..." />
+              </div>
+              <span class="dp-filter-trigger has-active"><svg viewBox="-48 -48 608 608" fill="currentColor" aria-hidden="true"><path d="M16 90.259h243.605c7.342 33.419 37.186 58.508 72.778 58.508s65.436-25.088 72.778-58.508H496c8.836 0 16-7.164 16-16s-7.164-16-16-16h-90.847c-7.356-33.402-37.241-58.507-72.77-58.507-35.548 0-65.419 25.101-72.772 58.507H16c-8.836 0-16 7.164-16 16s7.164 16 16 16m273.877-15.958.001-.172c.07-23.367 19.137-42.376 42.505-42.376 23.335 0 42.403 18.983 42.504 42.339l.003.235c-.037 23.407-19.091 42.441-42.507 42.441-23.406 0-42.454-19.015-42.507-42.408zM496 421.74h-90.847c-7.357-33.401-37.241-58.507-72.77-58.507-35.548 0-65.419 25.102-72.772 58.507H16c-8.836 0-16 7.163-16 16s7.164 16 16 16h243.605c7.342 33.419 37.186 58.508 72.778 58.508s65.436-25.089 72.778-58.508H496c8.836 0 16-7.163 16-16s-7.164-16-16-16m-163.617 58.508c-23.406 0-42.454-19.015-42.507-42.408l.001-.058.001-.172c.07-23.367 19.137-42.377 42.505-42.377 23.335 0 42.403 18.983 42.504 42.338l.003.235c-.034 23.41-19.089 42.442-42.507 42.442M496 240H252.395c-7.342-33.419-37.186-58.507-72.778-58.507S114.181 206.581 106.839 240H16c-8.836 0-16 7.164-16 16s7.164 16 16 16h90.847c7.357 33.401 37.241 58.507 72.77 58.507 35.548 0 65.419-25.102 72.772-58.507H496c8.836 0 16-7.163 16-16s-7.164-16-16-16m-273.877 15.958-.001.172c-.07 23.367-19.137 42.376-42.505 42.376-23.335 0-42.403-18.983-42.504-42.338l-.003-.234c.035-23.41 19.09-42.441 42.507-42.441 23.406 0 42.454 19.014 42.507 42.408z"/></svg><span class="dp-filter-badge">2</span></span>
+            </div>
+            <div class="dp-cat-row">
+              <span class="dp-cat-item active"><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:all" alt="All" /></span><span class="dp-cat-label">All</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:trending" alt="Trending" /></span><span class="dp-cat-label">Trending</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:grocery" alt="Grocery" /></span><span class="dp-cat-label">Grocery</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:kitchen" alt="Kitchen" /></span><span class="dp-cat-label">Kitchen</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:home" alt="Home" /></span><span class="dp-cat-label">Home</span></span>
             </div>
           </div>
-          <nav class="dp-bottom-nav" aria-label="Primary navigation"><span class="dp-nav-item active"><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/></svg></span><span>Home</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span>Categories</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span><span>Saved</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><img class="dp-nav-avatar" data-dp-asset="prod:avatar" alt="Profile" /></span><span>Profile</span></span></nav>
+          <div class="dp-body" style="overflow:hidden;">
+            <div class="dp-disclosure">
+              <svg data-icon="info" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 mt-0.5" aria-hidden="true">
+                <circle cx="12" cy="12" r="9.5"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
+              </svg>
+              <span>Affiliate disclosure: We may earn a commission when you buy on partner stores (Amazon, AliExpress, eBay, Walmart &amp; more), at no extra cost to you. Prices are checked periodically and may change on the store.</span>
+            </div>
+            <div class="dp-grid">
+              
+              <div class="dp-card">
+                <div class="dp-thumb-well">
+                  <span class="dp-discount-pill">-24%</span>
+                  <img class="dp-thumb-img" data-dp-asset="prod:oats" alt="Organic Rolled Oats" />
+                </div>
+                <div class="flex items-center justify-between gap-1 text-xs" style="color:var(--color-text-secondary);">
+                  <span class="dp-store-badge"><img class="dp-store-logo is-walmart" data-dp-asset="logo:Walmart" alt="Walmart" /></span>
+                  <span class="inline-flex items-center gap-0.5 font-semibold shrink-0" style="color:var(--color-text-primary);"><svg width="12" height="12" viewBox="0 0 24 24" fill="#FF591F" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>4.7</span>
+                </div>
+                <div class="dp-product-title">Organic Rolled Oats</div>
+                <div class="dp-product-unit">500g pouch</div>
+                <div class="dp-price-row"><span class="dp-price-now">৳ 779</span><span class="dp-price-was">৳ 1020</span></div>
+                <div class="dp-freshness">Checked 8m ago</div>
+                <div class="dp-card-actions">
+                  <span class="dp-buy-btn">Buy Now</span>
+                  <span class="dp-save-btn saved"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 20.5L12 15.8l-6.5 4.7V5.2A1.7 1.7 0 0 1 7.2 3.5h9.6a1.7 1.7 0 0 1 1.7 1.7v15.3z"/></svg></span>
+                </div>
+              </div>
+              
+              <div class="dp-card">
+                <div class="dp-thumb-well">
+                  <span class="dp-discount-pill">-19%</span>
+                  <img class="dp-thumb-img" data-dp-asset="prod:blender" alt="Portable USB Mini Blender" />
+                </div>
+                <div class="flex items-center justify-between gap-1 text-xs" style="color:var(--color-text-secondary);">
+                  <span class="dp-store-badge"><img class="dp-store-logo is-amazon" data-dp-asset="logo:Amazon" alt="Amazon" /></span>
+                  <span class="inline-flex items-center gap-0.5 font-semibold shrink-0" style="color:var(--color-text-primary);"><svg width="12" height="12" viewBox="0 0 24 24" fill="#FF591F" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>4.6</span>
+                </div>
+                <div class="dp-product-title">Portable USB Mini Blender</div>
+                <div class="dp-product-unit">380ml</div>
+                <div class="dp-price-row"><span class="dp-price-now">৳ 2999</span><span class="dp-price-was">৳ 3720</span></div>
+                <div class="dp-freshness">Checked 14m ago</div>
+                <div class="dp-card-actions">
+                  <span class="dp-buy-btn">Buy Now</span>
+                  <span class="dp-save-btn saved"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 20.5L12 15.8l-6.5 4.7V5.2A1.7 1.7 0 0 1 7.2 3.5h9.6a1.7 1.7 0 0 1 1.7 1.7v15.3z"/></svg></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <nav class="dp-bottom-nav" aria-label="Primary navigation">
+            <span class="dp-nav-item active">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-home" width="20" height="20" viewBox="0 0 64 64" aria-hidden="true">
+                  <g fill="currentColor">
+                    <path d="M19 46a2 2 0 0 1 2-2h22a2 2 0 1 1 0 4H21a2 2 0 0 1-2-2"></path>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M40.64 4.95c-5.073-3.933-12.207-3.933-17.28 0l-16 12.408A13.79 13.79 0 0 0 2 28.251v19.905C2 55.826 8.293 62 16 62h32c7.707 0 14-6.173 14-13.844V28.251c0-4.258-1.981-8.272-5.36-10.893zM25.812 8.111a10.125 10.125 0 0 1 12.376 0l16 12.408A9.79 9.79 0 0 1 58 28.25v19.905C58 53.568 53.548 58 48 58H16c-5.548 0-10-4.432-10-9.844V28.251c0-3.01 1.4-5.862 3.812-7.732z"></path>
+                  </g>
+                </svg></span>
+              <span>Home</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-categories" width="20" height="20" viewBox="0 0 64 64" aria-hidden="true">
+                  <g fill="currentColor" fill-rule="evenodd" clip-rule="evenodd">
+                    <path d="M10 2a8 8 0 0 0-8 8v12a8 8 0 0 0 8 8h12a8 8 0 0 0 8-8V10a8 8 0 0 0-8-8zm-4 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4zM49.95 3.557a2 2 0 0 0-3.9 0l-1.107 4.866a6 6 0 0 1-4.52 4.52l-4.867 1.107a2 2 0 0 0 0 3.9l4.867 1.107a6 6 0 0 1 4.52 4.52l1.107 4.866a2 2 0 0 0 3.9 0l1.107-4.866a6 6 0 0 1 4.52-4.52l4.867-1.107a2 2 0 0 0 0-3.9l-4.867-1.107a6 6 0 0 1-4.52-4.52zM43.638 16A10 10 0 0 0 48 11.638 10 10 0 0 0 52.362 16 10 10 0 0 0 48 20.362 10 10 0 0 0 43.638 16M2 42a8 8 0 0 1 8-8h12a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8zm8-4a4 4 0 0 0-4 4v12a4 4 0 0 0 4 4h12a4 4 0 0 0 4-4V42a4 4 0 0 0-4-4zM42 34a8 8 0 0 0-8 8v12a8 8 0 0 0 8 8h12a8 8 0 0 0 8-8V42a8 8 0 0 0-8-8zm-4 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H42a4 4 0 0 1-4-4z"></path>
+                  </g>
+                </svg></span>
+              <span>Categories</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-saved" width="20" height="20" viewBox="0 0 682.667 682.667" aria-hidden="true">
+                  <defs><clipPath id="nav-save-clip-fui-filter" clipPathUnits="userSpaceOnUse"><path d="M0 512h512V0H0Z"></path></clipPath></defs>
+                  <g clip-path="url(#nav-save-clip-fui-filter)" transform="matrix(1.33333 0 0 -1.33333 0 682.667)">
+                    <path d="M0 0a32.14 32.14 0 0 1-22.734-9.415 32.1 32.1 0 0 1-9.4-22.718v-427.904c0-12.13 9.801-21.963 21.931-21.963h.081a24.33 24.33 0 0 1 17.271 7.182c21.288 21.272 84.109 84.093 110.057 109.992 7.23 7.27 17.11 11.359 27.394 11.359s20.164-4.089 27.393-11.359c26.028-25.98 89.17-89.106 110.218-110.185 4.498-4.475 10.522-6.989 16.869-6.989 12.292 0 22.253 9.954 22.253 22.236v427.631A32.114 32.114 0 0 1 289.199 0Z" transform="translate(111.4 497)" fill="none" stroke="currentColor" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"></path>
+                  </g>
+                </svg></span>
+              <span>Saved</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><img class="dp-nav-avatar" data-dp-asset="prod:avatar" alt="Profile" /></span>
+              <span>Profile</span>
+            </span>
+          </nav>
           <div class="dp-filter-sheet-backdrop" role="presentation">
             <section class="dp-filter-sheet" aria-label="Filters bottom sheet">
               <div class="dp-filter-header">
@@ -2617,80 +2668,123 @@
         <div class="dp-phone">
           <div class="dp-statusbar"><span>9:30</span><span class="dp-status-icons" aria-hidden="true"><svg width="14" height="12" viewBox="0 0 16 12" fill="currentColor"><path d="M8 12L0.5 3.6C2.6 1.8 5.2 0.8 8 0.8s5.4 1 7.5 2.8L8 12z" opacity="0.22"/></svg><svg width="12" height="12" viewBox="0 0 14 14" fill="currentColor"><polygon points="1,13 13,1 13,13"/></svg><svg width="9" height="13" viewBox="0 0 10 14" fill="currentColor"><rect x="3" y="0" width="4" height="1.5" rx="0.5" opacity="0.28"/><rect x="1" y="1.8" width="8" height="12" rx="1.2" opacity="0.28"/><rect x="1" y="6.8" width="8" height="7" rx="1"/></svg></span></div>
           
-    <div class="dp-header-seamless">
-      <div class="dp-topbar">
-        <div class="min-w-0 flex flex-col gap-0.5">
-          <div class="text-lg leading-6 font-medium truncate" style="color:var(--color-text-primary);">Good morning, Alex</div>
-          <span class="dp-location-btn"><svg width="16" height="16" viewBox="0 0 48 48" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="40" rx="17" ry="5.5"/><path d="M24 39 12.5 23A12.5 12.5 0 1 1 35.5 23L24 39Z" fill="#FAFAFA"/><circle cx="24" cy="19" r="4.8"/></svg><span class="truncate">Dhaka, Bangladesh</span></span>
-        </div>
-        <div class="flex items-center gap-2 shrink-0">
-          <span class="dp-icon-btn"><span class="dp-notif-dot" aria-hidden="true"></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span>
-          <span class="dp-icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>
-        </div>
-      </div>
-      <div class="dp-search-row">
-        <div class="dp-search-wrap">
-          <svg class="dp-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
-          <input class="dp-search-input" type="text" readonly value="" placeholder="Search grocery, kitchen, tech..." />
-        </div>
-        <span class="dp-filter-trigger "><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><circle cx="9" cy="6" r="2" fill="#FFFFFF"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2" fill="#FFFFFF"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="10" cy="18" r="2" fill="#FFFFFF"/></svg></span>
-      </div>
-      <div class="dp-cat-row">
-        <span class="dp-cat-item active"><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:all" alt="All" /></span><span class="dp-cat-label">All</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:trending" alt="Trending" /></span><span class="dp-cat-label">Trending</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:grocery" alt="Grocery" /></span><span class="dp-cat-label">Grocery</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:kitchen" alt="Kitchen" /></span><span class="dp-cat-label">Kitchen</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:home" alt="Home" /></span><span class="dp-cat-label">Home</span></span>
-      </div>
-    </div>
+          <div class="dp-header-seamless">
+            <div class="dp-topbar">
+              <div class="min-w-0 flex flex-col gap-0.5">
+                <div class="text-lg leading-6 font-medium truncate" style="color:var(--color-text-primary);">Good afternoon, Alex</div>
+                <span class="dp-location-btn"><svg data-icon="location-pin" width="20" height="20" viewBox="0 0 48 48" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="40" rx="17" ry="5.5"/><path d="M24 39 12.5 23A12.5 12.5 0 1 1 35.5 23L24 39Z" fill="#FAFAFA"/><circle cx="24" cy="19" r="4.8"/></svg><span class="truncate">Dhaka, Bangladesh</span></span>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <span class="dp-icon-btn"><svg data-icon="bell" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 24c-1.93 0-3.5-1.57-3.5-3.5a.5.5 0 0 1 1 0c0 1.378 1.122 2.5 2.5 2.5s2.5-1.122 2.5-2.5a.5.5 0 0 1 1 0c0 1.93-1.57 3.5-3.5 3.5" fill="#171717" stroke="#171717" stroke-width="0.8" stroke-linejoin="round"/><path d="M18.5 21h-17a1.502 1.502 0 0 1-.975-2.64 1 1 0 0 1 .064-.046A6.98 6.98 0 0 0 3 13.04V10c0-3.292 2.337-6.173 5.558-6.849a.5.5 0 1 1 .205.979A6.02 6.02 0 0 0 4 10v3.04a7.97 7.97 0 0 1-2.816 6.081l-.046.035A.5.5 0 0 0 1.5 20h17a.5.5 0 0 0 .362-.845l-.044-.033a7.94 7.94 0 0 1-2.166-2.922.5.5 0 1 1 .916-.402 7 7 0 0 0 1.845 2.516.4.4 0 0 1 .062.045A1.502 1.502 0 0 1 18.5 21" fill="#171717" stroke="#171717" stroke-width="0.8" stroke-linejoin="round"/><circle cx="17.5" cy="6.5" r="6.5" fill="#FF591F"/><path d="M19 9.5h-3a.5.5 0 0 1-.5-.5v-.75A2.25 2.25 0 0 1 17.75 6a.75.75 0 0 0 0-1.5H16a.5.5 0 0 1 0-1h1.75c.965 0 1.75.785 1.75 1.75S18.715 7 17.75 7c-.689 0-1.25.561-1.25 1.25v.25H19a.5.5 0 0 1 0 1" fill="#FFFFFF"/></svg></span>
+                <span class="dp-icon-btn"><svg data-icon="settings" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                  </svg></span>
+              </div>
+            </div>
+            <div class="dp-search-row">
+              <div class="dp-search-wrap">
+                <svg data-icon="search" class="dp-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7.5"/>
+                <line x1="20" y1="20" x2="16.35" y2="16.35"/>
+              </svg>
+                <input class="dp-search-input" type="text" readonly value="" placeholder="Search grocery, kitchen,..." />
+              </div>
+              <span class="dp-filter-trigger "><svg viewBox="-48 -48 608 608" fill="currentColor" aria-hidden="true"><path d="M16 90.259h243.605c7.342 33.419 37.186 58.508 72.778 58.508s65.436-25.088 72.778-58.508H496c8.836 0 16-7.164 16-16s-7.164-16-16-16h-90.847c-7.356-33.402-37.241-58.507-72.77-58.507-35.548 0-65.419 25.101-72.772 58.507H16c-8.836 0-16 7.164-16 16s7.164 16 16 16m273.877-15.958.001-.172c.07-23.367 19.137-42.376 42.505-42.376 23.335 0 42.403 18.983 42.504 42.339l.003.235c-.037 23.407-19.091 42.441-42.507 42.441-23.406 0-42.454-19.015-42.507-42.408zM496 421.74h-90.847c-7.357-33.401-37.241-58.507-72.77-58.507-35.548 0-65.419 25.102-72.772 58.507H16c-8.836 0-16 7.163-16 16s7.164 16 16 16h243.605c7.342 33.419 37.186 58.508 72.778 58.508s65.436-25.089 72.778-58.508H496c8.836 0 16-7.163 16-16s-7.164-16-16-16m-163.617 58.508c-23.406 0-42.454-19.015-42.507-42.408l.001-.058.001-.172c.07-23.367 19.137-42.377 42.505-42.377 23.335 0 42.403 18.983 42.504 42.338l.003.235c-.034 23.41-19.089 42.442-42.507 42.442M496 240H252.395c-7.342-33.419-37.186-58.507-72.778-58.507S114.181 206.581 106.839 240H16c-8.836 0-16 7.164-16 16s7.164 16 16 16h90.847c7.357 33.401 37.241 58.507 72.77 58.507 35.548 0 65.419-25.102 72.772-58.507H496c8.836 0 16-7.163 16-16s-7.164-16-16-16m-273.877 15.958-.001.172c-.07 23.367-19.137 42.376-42.505 42.376-23.335 0-42.403-18.983-42.504-42.338l-.003-.234c.035-23.41 19.09-42.441 42.507-42.441 23.406 0 42.454 19.014 42.507 42.408z"/></svg></span>
+            </div>
+            <div class="dp-cat-row">
+              <span class="dp-cat-item active"><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:all" alt="All" /></span><span class="dp-cat-label">All</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:trending" alt="Trending" /></span><span class="dp-cat-label">Trending</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:grocery" alt="Grocery" /></span><span class="dp-cat-label">Grocery</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:kitchen" alt="Kitchen" /></span><span class="dp-cat-label">Kitchen</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:home" alt="Home" /></span><span class="dp-cat-label">Home</span></span>
+            </div>
+          </div>
           <div class="dp-body" style="overflow:hidden;">
             <div class="dp-handoff-card visible" role="status">
               <span class="dp-handoff-badge" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
               <div class="min-w-0 flex-1">
-                <div class="text-[13px] leading-[18px] font-medium truncate" style="color:var(--color-text-primary);">Redirecting to Amazon...</div>
+                <div class="text-[13px] leading-[18px] font-medium truncate" style="color:var(--color-text-primary);">Redirecting to Amazon</div>
                 <div class="text-xs leading-4 font-normal truncate" style="color:var(--color-text-secondary);">Portable USB Mini Blender (Opening product page)</div>
               </div>
               <span class="dp-handoff-close" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span>
             </div>
-            <div class="dp-disclosure"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0" style="margin-top:2px;" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span>Affiliate disclosure: We may earn a commission when you buy through partner stores, at no extra cost to you.</span></div>
+            <div class="dp-disclosure">
+              <svg data-icon="info" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 mt-0.5" aria-hidden="true">
+                <circle cx="12" cy="12" r="9.5"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
+              </svg>
+              <span>Affiliate disclosure: We may earn a commission when you buy on partner stores (Amazon, AliExpress, eBay, Walmart &amp; more), at no extra cost to you. Prices are checked periodically and may change on the store.</span>
+            </div>
             <div class="dp-grid">
               
-    <div class="dp-card">
-      <div class="dp-thumb-well">
-        <span class="dp-discount-pill">-24%</span>
-        <img class="dp-thumb-img" data-dp-asset="prod:oats" alt="Organic Rolled Oats" />
-      </div>
-      <div class="flex items-center justify-between gap-1 text-xs" style="color:var(--color-text-secondary);">
-        <span class="dp-store-badge"><img class="dp-store-logo is-walmart" data-dp-asset="logo:Walmart" alt="Walmart" /></span>
-        <span class="inline-flex items-center gap-0.5 font-semibold shrink-0" style="color:var(--color-text-primary);"><svg width="12" height="12" viewBox="0 0 24 24" fill="#FF591F" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>4.7</span>
-      </div>
-      <div class="dp-product-title">Organic Rolled Oats</div>
-      <div class="dp-product-unit">500g pouch</div>
-      <div class="dp-price-row"><span class="dp-price-now">৳ 779</span><span class="dp-price-was">৳ 1020</span></div>
-      <div class="dp-freshness">Checked 8m ago</div>
-      <div class="dp-card-actions">
-        <span class="dp-buy-btn">Buy Now</span>
-        <span class="dp-save-btn saved"><svg width="16" height="16" viewBox="0 0 24 24" fill="#FF591F" stroke="#FF591F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
-      </div>
-    </div>
+              <div class="dp-card">
+                <div class="dp-thumb-well">
+                  <span class="dp-discount-pill">-24%</span>
+                  <img class="dp-thumb-img" data-dp-asset="prod:oats" alt="Organic Rolled Oats" />
+                </div>
+                <div class="flex items-center justify-between gap-1 text-xs" style="color:var(--color-text-secondary);">
+                  <span class="dp-store-badge"><img class="dp-store-logo is-walmart" data-dp-asset="logo:Walmart" alt="Walmart" /></span>
+                  <span class="inline-flex items-center gap-0.5 font-semibold shrink-0" style="color:var(--color-text-primary);"><svg width="12" height="12" viewBox="0 0 24 24" fill="#FF591F" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>4.7</span>
+                </div>
+                <div class="dp-product-title">Organic Rolled Oats</div>
+                <div class="dp-product-unit">500g pouch</div>
+                <div class="dp-price-row"><span class="dp-price-now">৳ 779</span><span class="dp-price-was">৳ 1020</span></div>
+                <div class="dp-freshness">Checked 8m ago</div>
+                <div class="dp-card-actions">
+                  <span class="dp-buy-btn">Buy Now</span>
+                  <span class="dp-save-btn saved"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 20.5L12 15.8l-6.5 4.7V5.2A1.7 1.7 0 0 1 7.2 3.5h9.6a1.7 1.7 0 0 1 1.7 1.7v15.3z"/></svg></span>
+                </div>
+              </div>
               
-    <div class="dp-card">
-      <div class="dp-thumb-well">
-        <span class="dp-discount-pill">-19%</span>
-        <img class="dp-thumb-img" data-dp-asset="prod:blender" alt="Portable USB Mini Blender" />
-      </div>
-      <div class="flex items-center justify-between gap-1 text-xs" style="color:var(--color-text-secondary);">
-        <span class="dp-store-badge"><img class="dp-store-logo is-amazon" data-dp-asset="logo:Amazon" alt="Amazon" /></span>
-        <span class="inline-flex items-center gap-0.5 font-semibold shrink-0" style="color:var(--color-text-primary);"><svg width="12" height="12" viewBox="0 0 24 24" fill="#FF591F" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>4.6</span>
-      </div>
-      <div class="dp-product-title">Portable USB Mini Blender</div>
-      <div class="dp-product-unit">380ml</div>
-      <div class="dp-price-row"><span class="dp-price-now">৳ 2999</span><span class="dp-price-was">৳ 3720</span></div>
-      <div class="dp-freshness">Checked 14m ago</div>
-      <div class="dp-card-actions">
-        <span class="dp-buy-btn">Buy Now</span>
-        <span class="dp-save-btn saved"><svg width="16" height="16" viewBox="0 0 24 24" fill="#FF591F" stroke="#FF591F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
-      </div>
-    </div>
+              <div class="dp-card">
+                <div class="dp-thumb-well">
+                  <span class="dp-discount-pill">-19%</span>
+                  <img class="dp-thumb-img" data-dp-asset="prod:blender" alt="Portable USB Mini Blender" />
+                </div>
+                <div class="flex items-center justify-between gap-1 text-xs" style="color:var(--color-text-secondary);">
+                  <span class="dp-store-badge"><img class="dp-store-logo is-amazon" data-dp-asset="logo:Amazon" alt="Amazon" /></span>
+                  <span class="inline-flex items-center gap-0.5 font-semibold shrink-0" style="color:var(--color-text-primary);"><svg width="12" height="12" viewBox="0 0 24 24" fill="#FF591F" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>4.6</span>
+                </div>
+                <div class="dp-product-title">Portable USB Mini Blender</div>
+                <div class="dp-product-unit">380ml</div>
+                <div class="dp-price-row"><span class="dp-price-now">৳ 2999</span><span class="dp-price-was">৳ 3720</span></div>
+                <div class="dp-freshness">Checked 14m ago</div>
+                <div class="dp-card-actions">
+                  <span class="dp-buy-btn">Buy Now</span>
+                  <span class="dp-save-btn saved"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 20.5L12 15.8l-6.5 4.7V5.2A1.7 1.7 0 0 1 7.2 3.5h9.6a1.7 1.7 0 0 1 1.7 1.7v15.3z"/></svg></span>
+                </div>
+              </div>
             </div>
           </div>
-          <nav class="dp-bottom-nav" aria-label="Primary navigation"><span class="dp-nav-item active"><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/></svg></span><span>Home</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span>Categories</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span><span>Saved</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><img class="dp-nav-avatar" data-dp-asset="prod:avatar" alt="Profile" /></span><span>Profile</span></span></nav>
+          
+          <nav class="dp-bottom-nav" aria-label="Primary navigation">
+            <span class="dp-nav-item active">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-home" width="20" height="20" viewBox="0 0 64 64" aria-hidden="true">
+                  <g fill="currentColor">
+                    <path d="M19 46a2 2 0 0 1 2-2h22a2 2 0 1 1 0 4H21a2 2 0 0 1-2-2"></path>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M40.64 4.95c-5.073-3.933-12.207-3.933-17.28 0l-16 12.408A13.79 13.79 0 0 0 2 28.251v19.905C2 55.826 8.293 62 16 62h32c7.707 0 14-6.173 14-13.844V28.251c0-4.258-1.981-8.272-5.36-10.893zM25.812 8.111a10.125 10.125 0 0 1 12.376 0l16 12.408A9.79 9.79 0 0 1 58 28.25v19.905C58 53.568 53.548 58 48 58H16c-5.548 0-10-4.432-10-9.844V28.251c0-3.01 1.4-5.862 3.812-7.732z"></path>
+                  </g>
+                </svg></span>
+              <span>Home</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-categories" width="20" height="20" viewBox="0 0 64 64" aria-hidden="true">
+                  <g fill="currentColor" fill-rule="evenodd" clip-rule="evenodd">
+                    <path d="M10 2a8 8 0 0 0-8 8v12a8 8 0 0 0 8 8h12a8 8 0 0 0 8-8V10a8 8 0 0 0-8-8zm-4 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4zM49.95 3.557a2 2 0 0 0-3.9 0l-1.107 4.866a6 6 0 0 1-4.52 4.52l-4.867 1.107a2 2 0 0 0 0 3.9l4.867 1.107a6 6 0 0 1 4.52 4.52l1.107 4.866a2 2 0 0 0 3.9 0l1.107-4.866a6 6 0 0 1 4.52-4.52l4.867-1.107a2 2 0 0 0 0-3.9l-4.867-1.107a6 6 0 0 1-4.52-4.52zM43.638 16A10 10 0 0 0 48 11.638 10 10 0 0 0 52.362 16 10 10 0 0 0 48 20.362 10 10 0 0 0 43.638 16M2 42a8 8 0 0 1 8-8h12a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8zm8-4a4 4 0 0 0-4 4v12a4 4 0 0 0 4 4h12a4 4 0 0 0 4-4V42a4 4 0 0 0-4-4zM42 34a8 8 0 0 0-8 8v12a8 8 0 0 0 8 8h12a8 8 0 0 0 8-8V42a8 8 0 0 0-8-8zm-4 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H42a4 4 0 0 1-4-4z"></path>
+                  </g>
+                </svg></span>
+              <span>Categories</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-saved" width="20" height="20" viewBox="0 0 682.667 682.667" aria-hidden="true">
+                  <defs><clipPath id="nav-save-clip-fui-handoff" clipPathUnits="userSpaceOnUse"><path d="M0 512h512V0H0Z"></path></clipPath></defs>
+                  <g clip-path="url(#nav-save-clip-fui-handoff)" transform="matrix(1.33333 0 0 -1.33333 0 682.667)">
+                    <path d="M0 0a32.14 32.14 0 0 1-22.734-9.415 32.1 32.1 0 0 1-9.4-22.718v-427.904c0-12.13 9.801-21.963 21.931-21.963h.081a24.33 24.33 0 0 1 17.271 7.182c21.288 21.272 84.109 84.093 110.057 109.992 7.23 7.27 17.11 11.359 27.394 11.359s20.164-4.089 27.393-11.359c26.028-25.98 89.17-89.106 110.218-110.185 4.498-4.475 10.522-6.989 16.869-6.989 12.292 0 22.253 9.954 22.253 22.236v427.631A32.114 32.114 0 0 1 289.199 0Z" transform="translate(111.4 497)" fill="none" stroke="currentColor" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"></path>
+                  </g>
+                </svg></span>
+              <span>Saved</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><img class="dp-nav-avatar" data-dp-asset="prod:avatar" alt="Profile" /></span>
+              <span>Profile</span>
+            </span>
+          </nav>
         </div>
       </article>
 
@@ -3315,18 +3409,53 @@
                 <span class="dp-icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="11.5 18.5 5 12 11.5 5.5"/></svg></span>
                 <h2 class="text-xl leading-7 font-semibold truncate" style="color:var(--color-text-primary);">Profile</h2>
               </div>
-              <span class="dp-icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>
+              <span class="dp-icon-btn"><svg data-icon="settings" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                  </svg></span>
             </div>
           </div>
           <div class="dp-body">
-            <div class="dp-card" style="padding:18px;gap:14px;">
+            <div class="dp-card" style="padding:16px;gap:16px;">
               <strong class="text-base font-semibold" style="color:var(--color-text-primary);">Sign in to your account</strong>
-              <p class="text-sm leading-5 font-normal" style="color:var(--color-text-secondary);">You can browse all curated store deals as a guest. Create a free account to sync your saved deals and viewing history across devices.</p>
+              <p class="text-sm leading-5 font-normal" style="color:var(--color-text-secondary);">You can browse all curated store deals as a guest. Create a free account to sync your saved deals and viewing history.</p>
               <button class="dp-btn-primary" type="button" onclick="scrollToScreen('login')">Log in</button>
               <button class="dp-btn-secondary" type="button" onclick="scrollToScreen('signup')">Create account</button>
             </div>
           </div>
-          <nav class="dp-bottom-nav" aria-label="Primary navigation"><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/></svg></span><span>Home</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span>Categories</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span><span>Saved</span></span><span class="dp-nav-item active"><span class="dp-nav-icon-wrap"><img class="dp-nav-avatar" data-dp-asset="prod:avatar" alt="Profile" /></span><span>Profile</span></span></nav>
+          
+          <nav class="dp-bottom-nav" aria-label="Primary navigation">
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-home" width="20" height="20" viewBox="0 0 64 64" aria-hidden="true">
+                  <g fill="currentColor">
+                    <path d="M19 46a2 2 0 0 1 2-2h22a2 2 0 1 1 0 4H21a2 2 0 0 1-2-2"></path>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M40.64 4.95c-5.073-3.933-12.207-3.933-17.28 0l-16 12.408A13.79 13.79 0 0 0 2 28.251v19.905C2 55.826 8.293 62 16 62h32c7.707 0 14-6.173 14-13.844V28.251c0-4.258-1.981-8.272-5.36-10.893zM25.812 8.111a10.125 10.125 0 0 1 12.376 0l16 12.408A9.79 9.79 0 0 1 58 28.25v19.905C58 53.568 53.548 58 48 58H16c-5.548 0-10-4.432-10-9.844V28.251c0-3.01 1.4-5.862 3.812-7.732z"></path>
+                  </g>
+                </svg></span>
+              <span>Home</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-categories" width="20" height="20" viewBox="0 0 64 64" aria-hidden="true">
+                  <g fill="currentColor" fill-rule="evenodd" clip-rule="evenodd">
+                    <path d="M10 2a8 8 0 0 0-8 8v12a8 8 0 0 0 8 8h12a8 8 0 0 0 8-8V10a8 8 0 0 0-8-8zm-4 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4zM49.95 3.557a2 2 0 0 0-3.9 0l-1.107 4.866a6 6 0 0 1-4.52 4.52l-4.867 1.107a2 2 0 0 0 0 3.9l4.867 1.107a6 6 0 0 1 4.52 4.52l1.107 4.866a2 2 0 0 0 3.9 0l1.107-4.866a6 6 0 0 1 4.52-4.52l4.867-1.107a2 2 0 0 0 0-3.9l-4.867-1.107a6 6 0 0 1-4.52-4.52zM43.638 16A10 10 0 0 0 48 11.638 10 10 0 0 0 52.362 16 10 10 0 0 0 48 20.362 10 10 0 0 0 43.638 16M2 42a8 8 0 0 1 8-8h12a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8zm8-4a4 4 0 0 0-4 4v12a4 4 0 0 0 4 4h12a4 4 0 0 0 4-4V42a4 4 0 0 0-4-4zM42 34a8 8 0 0 0-8 8v12a8 8 0 0 0 8 8h12a8 8 0 0 0 8-8V42a8 8 0 0 0-8-8zm-4 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H42a4 4 0 0 1-4-4z"></path>
+                  </g>
+                </svg></span>
+              <span>Categories</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-saved" width="20" height="20" viewBox="0 0 682.667 682.667" aria-hidden="true">
+                  <defs><clipPath id="nav-save-clip-fui-pguest" clipPathUnits="userSpaceOnUse"><path d="M0 512h512V0H0Z"></path></clipPath></defs>
+                  <g clip-path="url(#nav-save-clip-fui-pguest)" transform="matrix(1.33333 0 0 -1.33333 0 682.667)">
+                    <path d="M0 0a32.14 32.14 0 0 1-22.734-9.415 32.1 32.1 0 0 1-9.4-22.718v-427.904c0-12.13 9.801-21.963 21.931-21.963h.081a24.33 24.33 0 0 1 17.271 7.182c21.288 21.272 84.109 84.093 110.057 109.992 7.23 7.27 17.11 11.359 27.394 11.359s20.164-4.089 27.393-11.359c26.028-25.98 89.17-89.106 110.218-110.185 4.498-4.475 10.522-6.989 16.869-6.989 12.292 0 22.253 9.954 22.253 22.236v427.631A32.114 32.114 0 0 1 289.199 0Z" transform="translate(111.4 497)" fill="none" stroke="currentColor" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"></path>
+                  </g>
+                </svg></span>
+              <span>Saved</span>
+            </span>
+            <span class="dp-nav-item active">
+              <span class="dp-nav-icon-wrap"><img class="dp-nav-avatar" data-dp-asset="prod:avatar" alt="Profile" /></span>
+              <span>Profile</span>
+            </span>
+          </nav>
         </div>
       </article>
 
@@ -3446,28 +3575,34 @@
         <div class="dp-phone">
           <div class="dp-statusbar"><span>9:30</span><span class="dp-status-icons" aria-hidden="true"><svg width="14" height="12" viewBox="0 0 16 12" fill="currentColor"><path d="M8 12L0.5 3.6C2.6 1.8 5.2 0.8 8 0.8s5.4 1 7.5 2.8L8 12z" opacity="0.22"/></svg><svg width="12" height="12" viewBox="0 0 14 14" fill="currentColor"><polygon points="1,13 13,1 13,13"/></svg><svg width="9" height="13" viewBox="0 0 10 14" fill="currentColor"><rect x="3" y="0" width="4" height="1.5" rx="0.5" opacity="0.28"/><rect x="1" y="1.8" width="8" height="12" rx="1.2" opacity="0.28"/><rect x="1" y="6.8" width="8" height="7" rx="1"/></svg></span></div>
           
-    <div class="dp-header-seamless">
-      <div class="dp-topbar">
-        <div class="min-w-0 flex flex-col gap-0.5">
-          <div class="text-lg leading-6 font-medium truncate" style="color:var(--color-text-primary);">Good morning, Alex</div>
-          <span class="dp-location-btn"><svg width="16" height="16" viewBox="0 0 48 48" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="40" rx="17" ry="5.5"/><path d="M24 39 12.5 23A12.5 12.5 0 1 1 35.5 23L24 39Z" fill="#FAFAFA"/><circle cx="24" cy="19" r="4.8"/></svg><span class="truncate">Dhaka, Bangladesh</span></span>
-        </div>
-        <div class="flex items-center gap-2 shrink-0">
-          <span class="dp-icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span>
-          <span class="dp-icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>
-        </div>
-      </div>
-      <div class="dp-search-row">
-        <div class="dp-search-wrap">
-          <svg class="dp-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
-          <input class="dp-search-input" type="text" readonly value="" placeholder="Search grocery, kitchen, tech..." />
-        </div>
-        <span class="dp-filter-trigger "><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><circle cx="9" cy="6" r="2" fill="#FFFFFF"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2" fill="#FFFFFF"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="10" cy="18" r="2" fill="#FFFFFF"/></svg></span>
-      </div>
-      <div class="dp-cat-row">
-        <span class="dp-cat-item active"><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:all" alt="All" /></span><span class="dp-cat-label">All</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:trending" alt="Trending" /></span><span class="dp-cat-label">Trending</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:grocery" alt="Grocery" /></span><span class="dp-cat-label">Grocery</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:kitchen" alt="Kitchen" /></span><span class="dp-cat-label">Kitchen</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:home" alt="Home" /></span><span class="dp-cat-label">Home</span></span>
-      </div>
-    </div>
+          <div class="dp-header-seamless">
+            <div class="dp-topbar">
+              <div class="min-w-0 flex flex-col gap-0.5">
+                <div class="text-lg leading-6 font-medium truncate" style="color:var(--color-text-primary);">Good afternoon, Alex</div>
+                <span class="dp-location-btn"><svg data-icon="location-pin" width="20" height="20" viewBox="0 0 48 48" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="40" rx="17" ry="5.5"/><path d="M24 39 12.5 23A12.5 12.5 0 1 1 35.5 23L24 39Z" fill="#FAFAFA"/><circle cx="24" cy="19" r="4.8"/></svg><span class="truncate">Dhaka, Bangladesh</span></span>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <span class="dp-icon-btn"><svg data-icon="bell" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 24c-1.93 0-3.5-1.57-3.5-3.5a.5.5 0 0 1 1 0c0 1.378 1.122 2.5 2.5 2.5s2.5-1.122 2.5-2.5a.5.5 0 0 1 1 0c0 1.93-1.57 3.5-3.5 3.5" fill="#171717" stroke="#171717" stroke-width="0.8" stroke-linejoin="round"/><path d="M18.5 21h-17a1.502 1.502 0 0 1-.975-2.64 1 1 0 0 1 .064-.046A6.98 6.98 0 0 0 3 13.04V10c0-3.292 2.337-6.173 5.558-6.849a.5.5 0 1 1 .205.979A6.02 6.02 0 0 0 4 10v3.04a7.97 7.97 0 0 1-2.816 6.081l-.046.035A.5.5 0 0 0 1.5 20h17a.5.5 0 0 0 .362-.845l-.044-.033a7.94 7.94 0 0 1-2.166-2.922.5.5 0 1 1 .916-.402 7 7 0 0 0 1.845 2.516.4.4 0 0 1 .062.045A1.502 1.502 0 0 1 18.5 21" fill="#171717" stroke="#171717" stroke-width="0.8" stroke-linejoin="round"/><circle cx="17.5" cy="6.5" r="6.5" fill="#FF591F"/><path d="M19 9.5h-3a.5.5 0 0 1-.5-.5v-.75A2.25 2.25 0 0 1 17.75 6a.75.75 0 0 0 0-1.5H16a.5.5 0 0 1 0-1h1.75c.965 0 1.75.785 1.75 1.75S18.715 7 17.75 7c-.689 0-1.25.561-1.25 1.25v.25H19a.5.5 0 0 1 0 1" fill="#FFFFFF"/></svg></span>
+                <span class="dp-icon-btn"><svg data-icon="settings" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                  </svg></span>
+              </div>
+            </div>
+            <div class="dp-search-row">
+              <div class="dp-search-wrap">
+                <svg data-icon="search" class="dp-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7.5"/>
+                <line x1="20" y1="20" x2="16.35" y2="16.35"/>
+              </svg>
+                <input class="dp-search-input" type="text" readonly value="" placeholder="Search grocery, kitchen,..." />
+              </div>
+              <span class="dp-filter-trigger "><svg viewBox="-48 -48 608 608" fill="currentColor" aria-hidden="true"><path d="M16 90.259h243.605c7.342 33.419 37.186 58.508 72.778 58.508s65.436-25.088 72.778-58.508H496c8.836 0 16-7.164 16-16s-7.164-16-16-16h-90.847c-7.356-33.402-37.241-58.507-72.77-58.507-35.548 0-65.419 25.101-72.772 58.507H16c-8.836 0-16 7.164-16 16s7.164 16 16 16m273.877-15.958.001-.172c.07-23.367 19.137-42.376 42.505-42.376 23.335 0 42.403 18.983 42.504 42.339l.003.235c-.037 23.407-19.091 42.441-42.507 42.441-23.406 0-42.454-19.015-42.507-42.408zM496 421.74h-90.847c-7.357-33.401-37.241-58.507-72.77-58.507-35.548 0-65.419 25.102-72.772 58.507H16c-8.836 0-16 7.163-16 16s7.164 16 16 16h243.605c7.342 33.419 37.186 58.508 72.778 58.508s65.436-25.089 72.778-58.508H496c8.836 0 16-7.163 16-16s-7.164-16-16-16m-163.617 58.508c-23.406 0-42.454-19.015-42.507-42.408l.001-.058.001-.172c.07-23.367 19.137-42.377 42.505-42.377 23.335 0 42.403 18.983 42.504 42.338l.003.235c-.034 23.41-19.089 42.442-42.507 42.442M496 240H252.395c-7.342-33.419-37.186-58.507-72.778-58.507S114.181 206.581 106.839 240H16c-8.836 0-16 7.164-16 16s7.164 16 16 16h90.847c7.357 33.401 37.241 58.507 72.77 58.507 35.548 0 65.419-25.102 72.772-58.507H496c8.836 0 16-7.163 16-16s-7.164-16-16-16m-273.877 15.958-.001.172c-.07 23.367-19.137 42.376-42.505 42.376-23.335 0-42.403-18.983-42.504-42.338l-.003-.234c.035-23.41 19.09-42.441 42.507-42.441 23.406 0 42.454 19.014 42.507 42.408z"/></svg></span>
+            </div>
+            <div class="dp-cat-row">
+              <span class="dp-cat-item active"><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:all" alt="All" /></span><span class="dp-cat-label">All</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:trending" alt="Trending" /></span><span class="dp-cat-label">Trending</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:grocery" alt="Grocery" /></span><span class="dp-cat-label">Grocery</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:kitchen" alt="Kitchen" /></span><span class="dp-cat-label">Kitchen</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:home" alt="Home" /></span><span class="dp-cat-label">Home</span></span>
+            </div>
+          </div>
           <div class="dp-body" style="overflow:hidden;">
             <div class="dp-loading-pill">Loading latest deals over 3G...</div>
             <div class="dp-grid">
@@ -3530,7 +3665,39 @@
                 </div>
             </div>
           </div>
-          <nav class="dp-bottom-nav" aria-label="Primary navigation"><span class="dp-nav-item active"><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/></svg></span><span>Home</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span>Categories</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span><span>Saved</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><img class="dp-nav-avatar" data-dp-asset="prod:avatar" alt="Profile" /></span><span>Profile</span></span></nav>
+          
+          <nav class="dp-bottom-nav" aria-label="Primary navigation">
+            <span class="dp-nav-item active">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-home" width="20" height="20" viewBox="0 0 64 64" aria-hidden="true">
+                  <g fill="currentColor">
+                    <path d="M19 46a2 2 0 0 1 2-2h22a2 2 0 1 1 0 4H21a2 2 0 0 1-2-2"></path>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M40.64 4.95c-5.073-3.933-12.207-3.933-17.28 0l-16 12.408A13.79 13.79 0 0 0 2 28.251v19.905C2 55.826 8.293 62 16 62h32c7.707 0 14-6.173 14-13.844V28.251c0-4.258-1.981-8.272-5.36-10.893zM25.812 8.111a10.125 10.125 0 0 1 12.376 0l16 12.408A9.79 9.79 0 0 1 58 28.25v19.905C58 53.568 53.548 58 48 58H16c-5.548 0-10-4.432-10-9.844V28.251c0-3.01 1.4-5.862 3.812-7.732z"></path>
+                  </g>
+                </svg></span>
+              <span>Home</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-categories" width="20" height="20" viewBox="0 0 64 64" aria-hidden="true">
+                  <g fill="currentColor" fill-rule="evenodd" clip-rule="evenodd">
+                    <path d="M10 2a8 8 0 0 0-8 8v12a8 8 0 0 0 8 8h12a8 8 0 0 0 8-8V10a8 8 0 0 0-8-8zm-4 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4zM49.95 3.557a2 2 0 0 0-3.9 0l-1.107 4.866a6 6 0 0 1-4.52 4.52l-4.867 1.107a2 2 0 0 0 0 3.9l4.867 1.107a6 6 0 0 1 4.52 4.52l1.107 4.866a2 2 0 0 0 3.9 0l1.107-4.866a6 6 0 0 1 4.52-4.52l4.867-1.107a2 2 0 0 0 0-3.9l-4.867-1.107a6 6 0 0 1-4.52-4.52zM43.638 16A10 10 0 0 0 48 11.638 10 10 0 0 0 52.362 16 10 10 0 0 0 48 20.362 10 10 0 0 0 43.638 16M2 42a8 8 0 0 1 8-8h12a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8zm8-4a4 4 0 0 0-4 4v12a4 4 0 0 0 4 4h12a4 4 0 0 0 4-4V42a4 4 0 0 0-4-4zM42 34a8 8 0 0 0-8 8v12a8 8 0 0 0 8 8h12a8 8 0 0 0 8-8V42a8 8 0 0 0-8-8zm-4 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H42a4 4 0 0 1-4-4z"></path>
+                  </g>
+                </svg></span>
+              <span>Categories</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-saved" width="20" height="20" viewBox="0 0 682.667 682.667" aria-hidden="true">
+                  <defs><clipPath id="nav-save-clip-fui-loading" clipPathUnits="userSpaceOnUse"><path d="M0 512h512V0H0Z"></path></clipPath></defs>
+                  <g clip-path="url(#nav-save-clip-fui-loading)" transform="matrix(1.33333 0 0 -1.33333 0 682.667)">
+                    <path d="M0 0a32.14 32.14 0 0 1-22.734-9.415 32.1 32.1 0 0 1-9.4-22.718v-427.904c0-12.13 9.801-21.963 21.931-21.963h.081a24.33 24.33 0 0 1 17.271 7.182c21.288 21.272 84.109 84.093 110.057 109.992 7.23 7.27 17.11 11.359 27.394 11.359s20.164-4.089 27.393-11.359c26.028-25.98 89.17-89.106 110.218-110.185 4.498-4.475 10.522-6.989 16.869-6.989 12.292 0 22.253 9.954 22.253 22.236v427.631A32.114 32.114 0 0 1 289.199 0Z" transform="translate(111.4 497)" fill="none" stroke="currentColor" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"></path>
+                  </g>
+                </svg></span>
+              <span>Saved</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><img class="dp-nav-avatar" data-dp-asset="prod:avatar" alt="Profile" /></span>
+              <span>Profile</span>
+            </span>
+          </nav>
         </div>
       </article>
 
@@ -3545,28 +3712,34 @@
         <div class="dp-phone">
           <div class="dp-statusbar"><span>9:30</span><span class="dp-status-icons" aria-hidden="true"><svg width="14" height="12" viewBox="0 0 16 12" fill="currentColor"><path d="M8 12L0.5 3.6C2.6 1.8 5.2 0.8 8 0.8s5.4 1 7.5 2.8L8 12z" opacity="0.22"/></svg><svg width="12" height="12" viewBox="0 0 14 14" fill="currentColor"><polygon points="1,13 13,1 13,13"/></svg><svg width="9" height="13" viewBox="0 0 10 14" fill="currentColor"><rect x="3" y="0" width="4" height="1.5" rx="0.5" opacity="0.28"/><rect x="1" y="1.8" width="8" height="12" rx="1.2" opacity="0.28"/><rect x="1" y="6.8" width="8" height="7" rx="1"/></svg></span></div>
           
-    <div class="dp-header-seamless">
-      <div class="dp-topbar">
-        <div class="min-w-0 flex flex-col gap-0.5">
-          <div class="text-lg leading-6 font-medium truncate" style="color:var(--color-text-primary);">Good morning, Alex</div>
-          <span class="dp-location-btn"><svg width="16" height="16" viewBox="0 0 48 48" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="40" rx="17" ry="5.5"/><path d="M24 39 12.5 23A12.5 12.5 0 1 1 35.5 23L24 39Z" fill="#FAFAFA"/><circle cx="24" cy="19" r="4.8"/></svg><span class="truncate">Dhaka, Bangladesh</span></span>
-        </div>
-        <div class="flex items-center gap-2 shrink-0">
-          <span class="dp-icon-btn"><span class="dp-notif-dot" aria-hidden="true"></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span>
-          <span class="dp-icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>
-        </div>
-      </div>
-      <div class="dp-search-row">
-        <div class="dp-search-wrap">
-          <svg class="dp-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
-          <input class="dp-search-input" type="text" readonly value="blender" placeholder="Search grocery, kitchen, tech..." />
-        </div>
-        <span class="dp-filter-trigger has-active"><span class="dp-filter-badge">1</span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><circle cx="9" cy="6" r="2" fill="#FFFFFF"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2" fill="#FFFFFF"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="10" cy="18" r="2" fill="#FFFFFF"/></svg></span>
-      </div>
-      <div class="dp-cat-row">
-        <span class="dp-cat-item active"><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:all" alt="All" /></span><span class="dp-cat-label">All</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:trending" alt="Trending" /></span><span class="dp-cat-label">Trending</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:grocery" alt="Grocery" /></span><span class="dp-cat-label">Grocery</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:kitchen" alt="Kitchen" /></span><span class="dp-cat-label">Kitchen</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:home" alt="Home" /></span><span class="dp-cat-label">Home</span></span>
-      </div>
-    </div>
+          <div class="dp-header-seamless">
+            <div class="dp-topbar">
+              <div class="min-w-0 flex flex-col gap-0.5">
+                <div class="text-lg leading-6 font-medium truncate" style="color:var(--color-text-primary);">Good afternoon, Alex</div>
+                <span class="dp-location-btn"><svg data-icon="location-pin" width="20" height="20" viewBox="0 0 48 48" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="40" rx="17" ry="5.5"/><path d="M24 39 12.5 23A12.5 12.5 0 1 1 35.5 23L24 39Z" fill="#FAFAFA"/><circle cx="24" cy="19" r="4.8"/></svg><span class="truncate">Dhaka, Bangladesh</span></span>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <span class="dp-icon-btn"><svg data-icon="bell" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 24c-1.93 0-3.5-1.57-3.5-3.5a.5.5 0 0 1 1 0c0 1.378 1.122 2.5 2.5 2.5s2.5-1.122 2.5-2.5a.5.5 0 0 1 1 0c0 1.93-1.57 3.5-3.5 3.5" fill="#171717" stroke="#171717" stroke-width="0.8" stroke-linejoin="round"/><path d="M18.5 21h-17a1.502 1.502 0 0 1-.975-2.64 1 1 0 0 1 .064-.046A6.98 6.98 0 0 0 3 13.04V10c0-3.292 2.337-6.173 5.558-6.849a.5.5 0 1 1 .205.979A6.02 6.02 0 0 0 4 10v3.04a7.97 7.97 0 0 1-2.816 6.081l-.046.035A.5.5 0 0 0 1.5 20h17a.5.5 0 0 0 .362-.845l-.044-.033a7.94 7.94 0 0 1-2.166-2.922.5.5 0 1 1 .916-.402 7 7 0 0 0 1.845 2.516.4.4 0 0 1 .062.045A1.502 1.502 0 0 1 18.5 21" fill="#171717" stroke="#171717" stroke-width="0.8" stroke-linejoin="round"/><circle cx="17.5" cy="6.5" r="6.5" fill="#FF591F"/><path d="M19 9.5h-3a.5.5 0 0 1-.5-.5v-.75A2.25 2.25 0 0 1 17.75 6a.75.75 0 0 0 0-1.5H16a.5.5 0 0 1 0-1h1.75c.965 0 1.75.785 1.75 1.75S18.715 7 17.75 7c-.689 0-1.25.561-1.25 1.25v.25H19a.5.5 0 0 1 0 1" fill="#FFFFFF"/></svg></span>
+                <span class="dp-icon-btn"><svg data-icon="settings" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                  </svg></span>
+              </div>
+            </div>
+            <div class="dp-search-row">
+              <div class="dp-search-wrap">
+                <svg data-icon="search" class="dp-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7.5"/>
+                <line x1="20" y1="20" x2="16.35" y2="16.35"/>
+              </svg>
+                <input class="dp-search-input" type="text" readonly value="blender" placeholder="Search grocery, kitchen,..." />
+              </div>
+              <span class="dp-filter-trigger has-active"><svg viewBox="-48 -48 608 608" fill="currentColor" aria-hidden="true"><path d="M16 90.259h243.605c7.342 33.419 37.186 58.508 72.778 58.508s65.436-25.088 72.778-58.508H496c8.836 0 16-7.164 16-16s-7.164-16-16-16h-90.847c-7.356-33.402-37.241-58.507-72.77-58.507-35.548 0-65.419 25.101-72.772 58.507H16c-8.836 0-16 7.164-16 16s7.164 16 16 16m273.877-15.958.001-.172c.07-23.367 19.137-42.376 42.505-42.376 23.335 0 42.403 18.983 42.504 42.339l.003.235c-.037 23.407-19.091 42.441-42.507 42.441-23.406 0-42.454-19.015-42.507-42.408zM496 421.74h-90.847c-7.357-33.401-37.241-58.507-72.77-58.507-35.548 0-65.419 25.102-72.772 58.507H16c-8.836 0-16 7.163-16 16s7.164 16 16 16h243.605c7.342 33.419 37.186 58.508 72.778 58.508s65.436-25.089 72.778-58.508H496c8.836 0 16-7.163 16-16s-7.164-16-16-16m-163.617 58.508c-23.406 0-42.454-19.015-42.507-42.408l.001-.058.001-.172c.07-23.367 19.137-42.377 42.505-42.377 23.335 0 42.403 18.983 42.504 42.338l.003.235c-.034 23.41-19.089 42.442-42.507 42.442M496 240H252.395c-7.342-33.419-37.186-58.507-72.778-58.507S114.181 206.581 106.839 240H16c-8.836 0-16 7.164-16 16s7.164 16 16 16h90.847c7.357 33.401 37.241 58.507 72.77 58.507 35.548 0 65.419-25.102 72.772-58.507H496c8.836 0 16-7.163 16-16s-7.164-16-16-16m-273.877 15.958-.001.172c-.07 23.367-19.137 42.376-42.505 42.376-23.335 0-42.403-18.983-42.504-42.338l-.003-.234c.035-23.41 19.09-42.441 42.507-42.441 23.406 0 42.454 19.014 42.507 42.408z"/></svg><span class="dp-filter-badge">1</span></span>
+            </div>
+            <div class="dp-cat-row">
+              <span class="dp-cat-item active"><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:all" alt="All" /></span><span class="dp-cat-label">All</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:trending" alt="Trending" /></span><span class="dp-cat-label">Trending</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:grocery" alt="Grocery" /></span><span class="dp-cat-label">Grocery</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:kitchen" alt="Kitchen" /></span><span class="dp-cat-label">Kitchen</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:home" alt="Home" /></span><span class="dp-cat-label">Home</span></span>
+            </div>
+          </div>
           <div class="dp-body">
             <div class="dp-state-card">
               <img class="w-24 h-24 object-contain block" src="data:image/jpeg;base64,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" alt="No matching deals" />
@@ -3576,7 +3749,39 @@
               <button class="dp-btn-secondary" type="button" onclick="scrollToScreen('home')">Clear search</button>
             </div>
           </div>
-          <nav class="dp-bottom-nav" aria-label="Primary navigation"><span class="dp-nav-item active"><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/></svg></span><span>Home</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span>Categories</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span><span>Saved</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><img class="dp-nav-avatar" data-dp-asset="prod:avatar" alt="Profile" /></span><span>Profile</span></span></nav>
+          
+          <nav class="dp-bottom-nav" aria-label="Primary navigation">
+            <span class="dp-nav-item active">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-home" width="20" height="20" viewBox="0 0 64 64" aria-hidden="true">
+                  <g fill="currentColor">
+                    <path d="M19 46a2 2 0 0 1 2-2h22a2 2 0 1 1 0 4H21a2 2 0 0 1-2-2"></path>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M40.64 4.95c-5.073-3.933-12.207-3.933-17.28 0l-16 12.408A13.79 13.79 0 0 0 2 28.251v19.905C2 55.826 8.293 62 16 62h32c7.707 0 14-6.173 14-13.844V28.251c0-4.258-1.981-8.272-5.36-10.893zM25.812 8.111a10.125 10.125 0 0 1 12.376 0l16 12.408A9.79 9.79 0 0 1 58 28.25v19.905C58 53.568 53.548 58 48 58H16c-5.548 0-10-4.432-10-9.844V28.251c0-3.01 1.4-5.862 3.812-7.732z"></path>
+                  </g>
+                </svg></span>
+              <span>Home</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-categories" width="20" height="20" viewBox="0 0 64 64" aria-hidden="true">
+                  <g fill="currentColor" fill-rule="evenodd" clip-rule="evenodd">
+                    <path d="M10 2a8 8 0 0 0-8 8v12a8 8 0 0 0 8 8h12a8 8 0 0 0 8-8V10a8 8 0 0 0-8-8zm-4 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4zM49.95 3.557a2 2 0 0 0-3.9 0l-1.107 4.866a6 6 0 0 1-4.52 4.52l-4.867 1.107a2 2 0 0 0 0 3.9l4.867 1.107a6 6 0 0 1 4.52 4.52l1.107 4.866a2 2 0 0 0 3.9 0l1.107-4.866a6 6 0 0 1 4.52-4.52l4.867-1.107a2 2 0 0 0 0-3.9l-4.867-1.107a6 6 0 0 1-4.52-4.52zM43.638 16A10 10 0 0 0 48 11.638 10 10 0 0 0 52.362 16 10 10 0 0 0 48 20.362 10 10 0 0 0 43.638 16M2 42a8 8 0 0 1 8-8h12a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8zm8-4a4 4 0 0 0-4 4v12a4 4 0 0 0 4 4h12a4 4 0 0 0 4-4V42a4 4 0 0 0-4-4zM42 34a8 8 0 0 0-8 8v12a8 8 0 0 0 8 8h12a8 8 0 0 0 8-8V42a8 8 0 0 0-8-8zm-4 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H42a4 4 0 0 1-4-4z"></path>
+                  </g>
+                </svg></span>
+              <span>Categories</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-saved" width="20" height="20" viewBox="0 0 682.667 682.667" aria-hidden="true">
+                  <defs><clipPath id="nav-save-clip-fui-empty" clipPathUnits="userSpaceOnUse"><path d="M0 512h512V0H0Z"></path></clipPath></defs>
+                  <g clip-path="url(#nav-save-clip-fui-empty)" transform="matrix(1.33333 0 0 -1.33333 0 682.667)">
+                    <path d="M0 0a32.14 32.14 0 0 1-22.734-9.415 32.1 32.1 0 0 1-9.4-22.718v-427.904c0-12.13 9.801-21.963 21.931-21.963h.081a24.33 24.33 0 0 1 17.271 7.182c21.288 21.272 84.109 84.093 110.057 109.992 7.23 7.27 17.11 11.359 27.394 11.359s20.164-4.089 27.393-11.359c26.028-25.98 89.17-89.106 110.218-110.185 4.498-4.475 10.522-6.989 16.869-6.989 12.292 0 22.253 9.954 22.253 22.236v427.631A32.114 32.114 0 0 1 289.199 0Z" transform="translate(111.4 497)" fill="none" stroke="currentColor" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"></path>
+                  </g>
+                </svg></span>
+              <span>Saved</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><img class="dp-nav-avatar" data-dp-asset="prod:avatar" alt="Profile" /></span>
+              <span>Profile</span>
+            </span>
+          </nav>
         </div>
       </article>
 
@@ -3591,28 +3796,34 @@
         <div class="dp-phone">
           <div class="dp-statusbar"><span>9:30</span><span class="dp-status-icons" aria-hidden="true"><svg width="14" height="12" viewBox="0 0 16 12" fill="currentColor"><path d="M8 12L0.5 3.6C2.6 1.8 5.2 0.8 8 0.8s5.4 1 7.5 2.8L8 12z" opacity="0.22"/></svg><svg width="12" height="12" viewBox="0 0 14 14" fill="currentColor"><polygon points="1,13 13,1 13,13"/></svg><svg width="9" height="13" viewBox="0 0 10 14" fill="currentColor"><rect x="3" y="0" width="4" height="1.5" rx="0.5" opacity="0.28"/><rect x="1" y="1.8" width="8" height="12" rx="1.2" opacity="0.28"/><rect x="1" y="6.8" width="8" height="7" rx="1"/></svg></span></div>
           
-    <div class="dp-header-seamless">
-      <div class="dp-topbar">
-        <div class="min-w-0 flex flex-col gap-0.5">
-          <div class="text-lg leading-6 font-medium truncate" style="color:var(--color-text-primary);">Good morning, Alex</div>
-          <span class="dp-location-btn"><svg width="16" height="16" viewBox="0 0 48 48" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="40" rx="17" ry="5.5"/><path d="M24 39 12.5 23A12.5 12.5 0 1 1 35.5 23L24 39Z" fill="#FAFAFA"/><circle cx="24" cy="19" r="4.8"/></svg><span class="truncate">Dhaka, Bangladesh</span></span>
-        </div>
-        <div class="flex items-center gap-2 shrink-0">
-          <span class="dp-icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span>
-          <span class="dp-icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>
-        </div>
-      </div>
-      <div class="dp-search-row">
-        <div class="dp-search-wrap">
-          <svg class="dp-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
-          <input class="dp-search-input" type="text" readonly value="" placeholder="Search grocery, kitchen, tech..." />
-        </div>
-        <span class="dp-filter-trigger "><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><circle cx="9" cy="6" r="2" fill="#FFFFFF"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2" fill="#FFFFFF"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="10" cy="18" r="2" fill="#FFFFFF"/></svg></span>
-      </div>
-      <div class="dp-cat-row">
-        <span class="dp-cat-item active"><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:all" alt="All" /></span><span class="dp-cat-label">All</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:trending" alt="Trending" /></span><span class="dp-cat-label">Trending</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:grocery" alt="Grocery" /></span><span class="dp-cat-label">Grocery</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:kitchen" alt="Kitchen" /></span><span class="dp-cat-label">Kitchen</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:home" alt="Home" /></span><span class="dp-cat-label">Home</span></span>
-      </div>
-    </div>
+          <div class="dp-header-seamless">
+            <div class="dp-topbar">
+              <div class="min-w-0 flex flex-col gap-0.5">
+                <div class="text-lg leading-6 font-medium truncate" style="color:var(--color-text-primary);">Good afternoon, Alex</div>
+                <span class="dp-location-btn"><svg data-icon="location-pin" width="20" height="20" viewBox="0 0 48 48" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="40" rx="17" ry="5.5"/><path d="M24 39 12.5 23A12.5 12.5 0 1 1 35.5 23L24 39Z" fill="#FAFAFA"/><circle cx="24" cy="19" r="4.8"/></svg><span class="truncate">Dhaka, Bangladesh</span></span>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <span class="dp-icon-btn"><svg data-icon="bell" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 24c-1.93 0-3.5-1.57-3.5-3.5a.5.5 0 0 1 1 0c0 1.378 1.122 2.5 2.5 2.5s2.5-1.122 2.5-2.5a.5.5 0 0 1 1 0c0 1.93-1.57 3.5-3.5 3.5" fill="#171717" stroke="#171717" stroke-width="0.8" stroke-linejoin="round"/><path d="M18.5 21h-17a1.502 1.502 0 0 1-.975-2.64 1 1 0 0 1 .064-.046A6.98 6.98 0 0 0 3 13.04V10c0-3.292 2.337-6.173 5.558-6.849a.5.5 0 1 1 .205.979A6.02 6.02 0 0 0 4 10v3.04a7.97 7.97 0 0 1-2.816 6.081l-.046.035A.5.5 0 0 0 1.5 20h17a.5.5 0 0 0 .362-.845l-.044-.033a7.94 7.94 0 0 1-2.166-2.922.5.5 0 1 1 .916-.402 7 7 0 0 0 1.845 2.516.4.4 0 0 1 .062.045A1.502 1.502 0 0 1 18.5 21" fill="#171717" stroke="#171717" stroke-width="0.8" stroke-linejoin="round"/><circle cx="17.5" cy="6.5" r="6.5" fill="#FF591F"/><path d="M19 9.5h-3a.5.5 0 0 1-.5-.5v-.75A2.25 2.25 0 0 1 17.75 6a.75.75 0 0 0 0-1.5H16a.5.5 0 0 1 0-1h1.75c.965 0 1.75.785 1.75 1.75S18.715 7 17.75 7c-.689 0-1.25.561-1.25 1.25v.25H19a.5.5 0 0 1 0 1" fill="#FFFFFF"/></svg></span>
+                <span class="dp-icon-btn"><svg data-icon="settings" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                  </svg></span>
+              </div>
+            </div>
+            <div class="dp-search-row">
+              <div class="dp-search-wrap">
+                <svg data-icon="search" class="dp-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7.5"/>
+                <line x1="20" y1="20" x2="16.35" y2="16.35"/>
+              </svg>
+                <input class="dp-search-input" type="text" readonly value="" placeholder="Search grocery, kitchen,..." />
+              </div>
+              <span class="dp-filter-trigger "><svg viewBox="-48 -48 608 608" fill="currentColor" aria-hidden="true"><path d="M16 90.259h243.605c7.342 33.419 37.186 58.508 72.778 58.508s65.436-25.088 72.778-58.508H496c8.836 0 16-7.164 16-16s-7.164-16-16-16h-90.847c-7.356-33.402-37.241-58.507-72.77-58.507-35.548 0-65.419 25.101-72.772 58.507H16c-8.836 0-16 7.164-16 16s7.164 16 16 16m273.877-15.958.001-.172c.07-23.367 19.137-42.376 42.505-42.376 23.335 0 42.403 18.983 42.504 42.339l.003.235c-.037 23.407-19.091 42.441-42.507 42.441-23.406 0-42.454-19.015-42.507-42.408zM496 421.74h-90.847c-7.357-33.401-37.241-58.507-72.77-58.507-35.548 0-65.419 25.102-72.772 58.507H16c-8.836 0-16 7.163-16 16s7.164 16 16 16h243.605c7.342 33.419 37.186 58.508 72.778 58.508s65.436-25.089 72.778-58.508H496c8.836 0 16-7.163 16-16s-7.164-16-16-16m-163.617 58.508c-23.406 0-42.454-19.015-42.507-42.408l.001-.058.001-.172c.07-23.367 19.137-42.377 42.505-42.377 23.335 0 42.403 18.983 42.504 42.338l.003.235c-.034 23.41-19.089 42.442-42.507 42.442M496 240H252.395c-7.342-33.419-37.186-58.507-72.778-58.507S114.181 206.581 106.839 240H16c-8.836 0-16 7.164-16 16s7.164 16 16 16h90.847c7.357 33.401 37.241 58.507 72.77 58.507 35.548 0 65.419-25.102 72.772-58.507H496c8.836 0 16-7.163 16-16s-7.164-16-16-16m-273.877 15.958-.001.172c-.07 23.367-19.137 42.376-42.505 42.376-23.335 0-42.403-18.983-42.504-42.338l-.003-.234c.035-23.41 19.09-42.441 42.507-42.441 23.406 0 42.454 19.014 42.507 42.408z"/></svg></span>
+            </div>
+            <div class="dp-cat-row">
+              <span class="dp-cat-item active"><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:all" alt="All" /></span><span class="dp-cat-label">All</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:trending" alt="Trending" /></span><span class="dp-cat-label">Trending</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:grocery" alt="Grocery" /></span><span class="dp-cat-label">Grocery</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:kitchen" alt="Kitchen" /></span><span class="dp-cat-label">Kitchen</span></span><span class="dp-cat-item "><span class="dp-cat-circle"><img class="dp-cat-3d-img" data-dp-asset="cat:home" alt="Home" /></span><span class="dp-cat-label">Home</span></span>
+            </div>
+          </div>
           <div class="dp-body">
             <div class="dp-state-card">
               <img class="w-24 h-24 object-contain block" src="data:image/jpeg;base64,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ADkn2FfV/wCzL8A7j4fxt4o8YRBPEF1FstrUnJtI2+8W/wCmjdMfwjI6kgeo+G/BXh/we7P4X8O6fpUrDa00FuPNI9DIct+tdRHcTdwa58RinW0WiOijh1S9TXoqgs8nepBcN3rhuddjyD4v/DNrjz/EvhqAtcgbr+1jH+uUdZFH98dx369fveFpIsiB0O5SMgivtX7WB94V4X8TvhTM93LrPgi3Wbzm3XenKQp3HrJHnjnuv4jOcD5rM8u537aiteq/U+2yXOORLD4h6dH+j/Q8e345zjHetv8AZ9ju9Q+L817pit9hhgl+1yKPlKlcAE+77Tj/AGfas6w+GvjXxhfLY/2ZPoGnFsXF5eoY9q98KcFj7D8x1r6n8BeDtE8AaFFpWgRYUYaedwPMnfuzH+Q6CufLMBU9oqk9EjuznNKEaEqNN8zkreh1tFIGDdKWvrj86CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAowKKKAE2L6Ck2L6CnUUAN2L6Cgxqf4RTqKAIzAh6rUMljG/tVqilYd2Z/9lJnOanis0jHWrNFFkF2IAAOKWiimIKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//Z" alt="Could not load deals" />
@@ -3621,7 +3832,39 @@
               <button class="dp-btn-primary" type="button" onclick="scrollToScreen('home')">Retry</button>
             </div>
           </div>
-          <nav class="dp-bottom-nav" aria-label="Primary navigation"><span class="dp-nav-item active"><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/></svg></span><span>Home</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span>Categories</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span><span>Saved</span></span><span class="dp-nav-item "><span class="dp-nav-icon-wrap"><img class="dp-nav-avatar" data-dp-asset="prod:avatar" alt="Profile" /></span><span>Profile</span></span></nav>
+          
+          <nav class="dp-bottom-nav" aria-label="Primary navigation">
+            <span class="dp-nav-item active">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-home" width="20" height="20" viewBox="0 0 64 64" aria-hidden="true">
+                  <g fill="currentColor">
+                    <path d="M19 46a2 2 0 0 1 2-2h22a2 2 0 1 1 0 4H21a2 2 0 0 1-2-2"></path>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M40.64 4.95c-5.073-3.933-12.207-3.933-17.28 0l-16 12.408A13.79 13.79 0 0 0 2 28.251v19.905C2 55.826 8.293 62 16 62h32c7.707 0 14-6.173 14-13.844V28.251c0-4.258-1.981-8.272-5.36-10.893zM25.812 8.111a10.125 10.125 0 0 1 12.376 0l16 12.408A9.79 9.79 0 0 1 58 28.25v19.905C58 53.568 53.548 58 48 58H16c-5.548 0-10-4.432-10-9.844V28.251c0-3.01 1.4-5.862 3.812-7.732z"></path>
+                  </g>
+                </svg></span>
+              <span>Home</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-categories" width="20" height="20" viewBox="0 0 64 64" aria-hidden="true">
+                  <g fill="currentColor" fill-rule="evenodd" clip-rule="evenodd">
+                    <path d="M10 2a8 8 0 0 0-8 8v12a8 8 0 0 0 8 8h12a8 8 0 0 0 8-8V10a8 8 0 0 0-8-8zm-4 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4zM49.95 3.557a2 2 0 0 0-3.9 0l-1.107 4.866a6 6 0 0 1-4.52 4.52l-4.867 1.107a2 2 0 0 0 0 3.9l4.867 1.107a6 6 0 0 1 4.52 4.52l1.107 4.866a2 2 0 0 0 3.9 0l1.107-4.866a6 6 0 0 1 4.52-4.52l4.867-1.107a2 2 0 0 0 0-3.9l-4.867-1.107a6 6 0 0 1-4.52-4.52zM43.638 16A10 10 0 0 0 48 11.638 10 10 0 0 0 52.362 16 10 10 0 0 0 48 20.362 10 10 0 0 0 43.638 16M2 42a8 8 0 0 1 8-8h12a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8zm8-4a4 4 0 0 0-4 4v12a4 4 0 0 0 4 4h12a4 4 0 0 0 4-4V42a4 4 0 0 0-4-4zM42 34a8 8 0 0 0-8 8v12a8 8 0 0 0 8 8h12a8 8 0 0 0 8-8V42a8 8 0 0 0-8-8zm-4 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H42a4 4 0 0 1-4-4z"></path>
+                  </g>
+                </svg></span>
+              <span>Categories</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><svg data-icon="nav-saved" width="20" height="20" viewBox="0 0 682.667 682.667" aria-hidden="true">
+                  <defs><clipPath id="nav-save-clip-fui-error" clipPathUnits="userSpaceOnUse"><path d="M0 512h512V0H0Z"></path></clipPath></defs>
+                  <g clip-path="url(#nav-save-clip-fui-error)" transform="matrix(1.33333 0 0 -1.33333 0 682.667)">
+                    <path d="M0 0a32.14 32.14 0 0 1-22.734-9.415 32.1 32.1 0 0 1-9.4-22.718v-427.904c0-12.13 9.801-21.963 21.931-21.963h.081a24.33 24.33 0 0 1 17.271 7.182c21.288 21.272 84.109 84.093 110.057 109.992 7.23 7.27 17.11 11.359 27.394 11.359s20.164-4.089 27.393-11.359c26.028-25.98 89.17-89.106 110.218-110.185 4.498-4.475 10.522-6.989 16.869-6.989 12.292 0 22.253 9.954 22.253 22.236v427.631A32.114 32.114 0 0 1 289.199 0Z" transform="translate(111.4 497)" fill="none" stroke="currentColor" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"></path>
+                  </g>
+                </svg></span>
+              <span>Saved</span>
+            </span>
+            <span class="dp-nav-item ">
+              <span class="dp-nav-icon-wrap"><img class="dp-nav-avatar" data-dp-asset="prod:avatar" alt="Profile" /></span>
+              <span>Profile</span>
+            </span>
+          </nav>
         </div>
       </article>
 
