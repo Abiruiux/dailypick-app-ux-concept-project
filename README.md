@@ -13,7 +13,7 @@ Live portfolio hub (Concept Study, 15-Screen Final UI, and Interactive Prototype
 
 DailyPick is a self-initiated personal UX/UI concept for a multi-store affiliate deal-discovery app covering seven everyday categories (Trending, Grocery, Kitchen, Home & Decor, Electronics, Accessories, and Toys) across API-backed global retail partners: Amazon, AliExpress, eBay, and Walmart.
 
-This concept started from my own idea of making everyday deal comparison simpler in one place rather than from formal user interviews. Every screen and interaction was prototyped in real HTML, CSS, and JavaScript and iterated through peer designer and developer critique. Moderated usability testing with real shoppers on 360px Android devices over Slow 3G is the planned next step.
+The initial idea started during my virtual UX/UI internship at **Codomax Digital Solutions** to make everyday deal comparison simpler in one place, rather than from formal user interviews. I then expanded and iterated it independently into v2 in real HTML, CSS, and JavaScript based on peer designer and developer critique. Moderated usability testing with real shoppers on 360px Android devices over Slow 3G is the planned next step.
 
 - **Typography:** Montserrat on the Google Material Design pixel scale (14px to 16px body text, 12px metadata floor).
 - **Color System:** 60-30-10 balance (#FAFAFA / #FFFFFF neutrals, #16664B Caterpillar Green primary, #FF591F Giants Orange focal highlights), verified to WCAG AA or AAA contrast.
