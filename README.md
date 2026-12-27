@@ -1,19 +1,19 @@
-# DailyPick UX/UI Case Study
+# DailyPick UX/UI Concept Project
 
-Live portfolio hub (Case Study, 15-Screen Final UI, and Interactive Prototype):
-**https://abiruiux.github.io/dailypick-app-ux-case-study/**
+Live portfolio hub (Concept Study, 15-Screen Final UI, and Interactive Prototype):
+**https://abiruiux.github.io/dailypick-app-ux-concept-project/**
 
 ## Direct Views
 
-- [Full UX Case Study](https://abiruiux.github.io/dailypick-app-ux-case-study/#case-study)
-- [Full UI Board (15 Separate Screens + 60-30-10 Tokens)](https://abiruiux.github.io/dailypick-app-ux-case-study/#full-ui)
-- [Interactive 360x800 Mobile Prototype (v2)](https://abiruiux.github.io/dailypick-app-ux-case-study/#prototype)
+- [Concept Study & Screen Breakdown](https://abiruiux.github.io/dailypick-app-ux-concept-project/#concept-study)
+- [Full UI Board (15 Separate Screens + 60-30-10 Tokens)](https://abiruiux.github.io/dailypick-app-ux-concept-project/#full-ui)
+- [Interactive 360x800 Mobile Prototype (v2)](https://abiruiux.github.io/dailypick-app-ux-concept-project/#prototype)
 
 ## Project Summary
 
-DailyPick is a personal multi-store affiliate deal-discovery app covering seven everyday categories (Trending, Grocery, Kitchen, Home & Decor, Electronics, Accessories, and Toys) across API-backed global retail partners: Amazon, AliExpress, eBay, and Walmart.
+DailyPick is a self-initiated personal UX/UI concept for a multi-store affiliate deal-discovery app covering seven everyday categories (Trending, Grocery, Kitchen, Home & Decor, Electronics, Accessories, and Toys) across API-backed global retail partners: Amazon, AliExpress, eBay, and Walmart.
 
-Designed for a global audience aged 18 through older adults with a strict design floor of 360px budget phones on Slow 3G connections:
+This concept started from my own idea of making everyday deal comparison simpler in one place rather than from formal user interviews. Every screen and interaction was prototyped in real HTML, CSS, and JavaScript and iterated through peer designer and developer critique. Moderated usability testing with real shoppers on 360px Android devices over Slow 3G is the planned next step.
 
 - **Typography:** Montserrat on the Google Material Design pixel scale (14px to 16px body text, 12px metadata floor).
 - **Color System:** 60-30-10 balance (#FAFAFA / #FFFFFF neutrals, #16664B Caterpillar Green primary, #FF591F Giants Orange focal highlights), verified to WCAG AA or AAA contrast.
@@ -24,11 +24,11 @@ Designed for a global audience aged 18 through older adults with a strict design
 
 | File | Purpose |
 | :--- | :--- |
-| `index.html` | Unified GitHub Pages portfolio hub with top navbar switching between Full UI, Prototype, and Full Case Study |
+| `index.html` | Unified GitHub Pages portfolio hub with top navbar switching between Full UI, Prototype, and Concept Study |
 | `dailypick-final-ui.html` | Complete 15-screen responsive UI board and 60-30-10 token reference |
 | `dailypick-prototype.html` | Standalone interactive 360x800 mobile prototype (v2) |
 | `dailypick-prototype-showcase.mp4` | 72-second end-to-end walkthrough recording of the v1 interactive build |
 
 ## Author
 
-Designed and prototyped in HTML, CSS, and JavaScript by **Abir Hussain Niloy**.
+Self-initiated concept designed and prototyped in HTML, CSS, and JavaScript by **Abir Hussain Niloy**.
